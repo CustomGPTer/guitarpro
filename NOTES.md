@@ -7,7 +7,7 @@ A big fix release: 39 faults put right across the tuner, chords, songs and pract
 - **Screen stays on** while the tuner, metronome, a song, the practice timer or a recording is running.
 - **Chords:** diagrams show every finger, and ukulele, banjo, mandolin and dropped tunings start with the usual shape.
 - **Correct sharps and flats** in scales, keys and tunings, and the ten waltzes are now in three-beat time.
-- **Practice:** an interrupted session is kept, rhythm taps are timed when your finger lands, and recordings are clearer.
+- **Practice:** an interrupted session is kept, rhythm taps are timed when your finger lands, and recordings are made at 44.1 kHz.
 - **Getting around:** Back returns to the page you came from, song search stays above the keyboard, and turning on dark mode no longer restarts the app.
 
 If you set a rhythm timing offset by hand, check it again after updating.
